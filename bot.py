@@ -59,10 +59,10 @@ async def addpoints(ctx, member: discord.Member, amount: int):
     points_collection.update_one(query, {"$set": {"points": new_points}})
 
   embed = discord.Embed(
-      title="✨ Nova Points Added",
+      title="<a:Novasuccess:1580051079033524314> Nova Points Added",
       description=(
-          f"Added **__{amount}__ Nova Points** 🪙 to {member.mention}!\n"
-          f"New Balance: **__{new_points}__ Nova Points** 🪙"
+          f"Added **__{amount}__ Nova Points** <:NovaPoint:1580254987001266277> to {member.mention}!\n"
+          f"New Balance: **__{new_points}__ Nova Points** <:NovaPoint:1580254987001266277>"
       ),
       color=discord.Color.green(),
   )
@@ -88,8 +88,8 @@ async def removepoints(ctx, member: discord.Member, amount: int):
   embed = discord.Embed(
       title="🔻 Nova Points Removed",
       description=(
-          f"Removed **__{amount}__ Nova Points** 🪙 from {member.mention}!\n"
-          f"New Balance: **__{new_points}__ Nova Points** 🪙"
+          f"Removed **__{amount}__ Nova Points** <:NovaPoint:1580254987001266277> from {member.mention}!\n"
+          f"New Balance: **__{new_points}__ Nova Points** <:NovaPoint:1580254987001266277>"
       ),
       color=discord.Color.red(),
   )
@@ -105,10 +105,10 @@ async def checkpoints(ctx, member: discord.Member = None):
   total_points = user_data["points"] if user_data else 0
 
   embed = discord.Embed(
-      title="✨ Nova Points Balance",
+      title="<a:Novasuccess:1580051079033524314> Nova Points Balance",
       description=(
           f"{target_user.mention} currently has **__{total_points}__ Nova"
-          " Points** 🪙"
+          " Points** <:NovaPoint:1580254987001266277>"
       ),
       color=discord.Color.gold(),
   )
@@ -132,7 +132,7 @@ async def leaderboard(ctx):
     user_id = user_doc["user_id"]
     pts = user_doc.get("points", 0)
     rank = medals[index] if index < 3 else f"**#{index + 1}**"
-    lines.append(f"{rank} <@{user_id}> — **__{pts}__ Nova Points** 🪙")
+    lines.append(f"{rank} <@{user_id}> — **__{pts}__ Nova Points** <:NovaPoint:1580254987001266277>")
 
   embed = discord.Embed(
       title="🏆 Nova Points Leaderboard",
