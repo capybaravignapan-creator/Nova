@@ -150,7 +150,7 @@ async def leaderboard(ctx):
 async def addpoints_error(ctx, error):
   if isinstance(error, commands.MissingPermissions):
     await ctx.send(
-        "❌ You need Administrator permissions to give Nova Points."
+        "<:NovaDeny:1580051152043511859> You need Administrator permissions to give Nova Points."
     )
   elif isinstance(error, commands.MissingRequiredArgument):
     await ctx.send(
@@ -166,7 +166,7 @@ async def addpoints_error(ctx, error):
 async def removepoints_error(ctx, error):
   if isinstance(error, commands.MissingPermissions):
     await ctx.send(
-        "❌ You need Administrator permissions to remove Nova Points."
+        "<:NovaDeny:1580051152043511859> You need Administrator permissions to remove Nova Points."
     )
   elif isinstance(error, commands.MissingRequiredArgument):
     await ctx.send(
