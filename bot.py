@@ -154,11 +154,11 @@ async def addpoints_error(ctx, error):
     )
   elif isinstance(error, commands.MissingRequiredArgument):
     await ctx.send(
-        "⚠️ Usage: `!addpoints @user amount` (Example: `!addpoints @Alex 50`)"
+        "<:NovaError:1580243188755468419> Usage: `!addpoints @user amount` (Example: `!addpoints @Alex 50`)"
     )
   elif isinstance(error, commands.BadArgument):
     await ctx.send(
-        "⚠️ Please mention a valid user and enter a whole number."
+        "<:NovaError:1580243188755468419> Please mention a valid user and enter a whole number."
     )
 
 
@@ -170,12 +170,12 @@ async def removepoints_error(ctx, error):
     )
   elif isinstance(error, commands.MissingRequiredArgument):
     await ctx.send(
-        "⚠️ Usage: `!removepoints @user amount` (Example: `!removepoints @Alex"
+        "<:NovaError:1580243188755468419> Usage: `!removepoints @user amount` (Example: `!removepoints @Alex"
         " 20`)"
     )
   elif isinstance(error, commands.BadArgument):
     await ctx.send(
-        "⚠️ Please mention a valid user and enter a whole number."
+        "<:NovaError:1580243188755468419> Please mention a valid user and enter a whole number."
     )
 
 
@@ -183,7 +183,7 @@ async def removepoints_error(ctx, error):
 async def checkpoints_error(ctx, error):
   if isinstance(error, commands.BadArgument):
     await ctx.send(
-        "⚠️ Could not find that user. Usage: `!checkpoints` or `!checkpoints"
+        "<:NovaError:1580243188755468419> Could not find that user. Usage: `!checkpoints` or `!checkpoints"
         " @user`"
     )
 
