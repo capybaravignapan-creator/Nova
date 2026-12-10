@@ -42,7 +42,11 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 async def on_ready():
   print(f"Logged in as {bot.user.name} (ID: {bot.user.id})")
   print("Bot is online and connected to MongoDB!")
-
+@bot.event
+async def on_message(message):
+  print(f"Saw message: {message.author} -> {message.content!r}", flush=True)
+  await bot.process_commands(message)
+  
 
 # Command 1: Add Nova Points (Admin only)
 @bot.command()
