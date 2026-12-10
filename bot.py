@@ -105,7 +105,7 @@ async def checkpoints(ctx, member: discord.Member = None):
   total_points = user_data["points"] if user_data else 0
 
   embed = discord.Embed(
-      title="<a:Novasuccess:1580051079033524314> Nova Points Balance",
+      title="<:cash:1580603418567905305> Nova Points Balance",
       description=(
           f"{target_user.mention} currently has **__{total_points}__ Nova"
           " Points** <:NovaPoint:1580254987001266277>"
@@ -125,7 +125,7 @@ async def leaderboard(ctx):
     await ctx.send("No one has any **Nova Points** yet!")
     return
 
-  medals = ["🥇", "🥈", "🥉"]
+  medals = ["<a:1stPlace:1580602627773956096>", "<a:2ndPlace:1580602728143659009>", "<a:3rdPlace:1580603225571336292>"]
   lines = []
 
   for index, user_doc in enumerate(top_users):
