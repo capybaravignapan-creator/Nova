@@ -105,7 +105,7 @@ async def checkpoints(ctx, member: discord.Member = None):
   total_points = user_data["points"] if user_data else 0
 
   embed = discord.Embed(
-      title="<:cash:1580603418567905305> Nova Points Balance",
+      title="<a:emoji_43:1580605487794233465> Nova Points Balance",
       description=(
           f"{target_user.mention} currently has **__{total_points}__ Nova"
           " Points** <:NovaPoint:1580254987001266277>"
