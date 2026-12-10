@@ -135,7 +135,7 @@ async def leaderboard(ctx):
     lines.append(f"{rank} <@{user_id}> — **__{pts}__ Nova Points** <:NovaPoint:1580254987001266277>")
 
   embed = discord.Embed(
-      title="🏆 Nova Points Leaderboard",
+      title="<:trophy:1580604810569191495> Nova Points Leaderboard",
       description="\n".join(lines),
       color=discord.Color.gold(),
   )
