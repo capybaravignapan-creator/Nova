@@ -46,7 +46,7 @@ async def on_ready():
 
 # Command 1: Add Nova Points (Admin only)
 @bot.command()
-@commands.has_role("1581318770461376612")
+@commands.has_role(1581318770461376612)
 async def addpoints(ctx, member: discord.Member, amount: int):
   query = {"user_id": member.id}
   user_data = points_collection.find_one(query)
@@ -72,7 +72,7 @@ async def addpoints(ctx, member: discord.Member, amount: int):
 
 # Command 2: Remove Nova Points (Admin only)
 @bot.command()
-@commands.has_role("1581318770461376612")
+@commands.has_role(1581318770461376612)
 async def removepoints(ctx, member: discord.Member, amount: int):
   query = {"user_id": member.id}
   user_data = points_collection.find_one(query)
