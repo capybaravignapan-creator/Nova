@@ -46,7 +46,7 @@ async def on_ready():
 
 # Command 1: Add Nova Points (Admin only)
 @bot.command()
-@commands.has_permissions(administrator=True)
+@commands.has_role("1581318770461376612")
 async def addpoints(ctx, member: discord.Member, amount: int):
   query = {"user_id": member.id}
   user_data = points_collection.find_one(query)
@@ -72,7 +72,7 @@ async def addpoints(ctx, member: discord.Member, amount: int):
 
 # Command 2: Remove Nova Points (Admin only)
 @bot.command()
-@commands.has_permissions(administrator=True)
+@commands.has_role("1581318770461376612")
 async def removepoints(ctx, member: discord.Member, amount: int):
   query = {"user_id": member.id}
   user_data = points_collection.find_one(query)
@@ -150,7 +150,7 @@ async def leaderboard(ctx):
 async def addpoints_error(ctx, error):
   if isinstance(error, commands.MissingPermissions):
     await ctx.send(
-        "<:NovaDeny:1580051152043511859> You need Administrator permissions to give Nova Points."
+        "<:NovaDeny:1580051152043511859> You need <@&1581318770461376612> role to give Nova Points."
     )
   elif isinstance(error, commands.MissingRequiredArgument):
     await ctx.send(
@@ -166,7 +166,7 @@ async def addpoints_error(ctx, error):
 async def removepoints_error(ctx, error):
   if isinstance(error, commands.MissingPermissions):
     await ctx.send(
-        "<:NovaDeny:1580051152043511859> You need Administrator permissions to remove Nova Points."
+        "<:NovaDeny:1580051152043511859> You need <@&1581318770461376612> role to remove Nova Points."
     )
   elif isinstance(error, commands.MissingRequiredArgument):
     await ctx.send(
